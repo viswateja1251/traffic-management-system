@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "author": "Neelam Reddy",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 19.2, "left": -110.36, "attrs": {} },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb1",
+      "top": -34.4,
+      "left": 77.9,
+      "attrs": { "common": "cathode" }
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb2",
+      "top": -87.4,
+      "left": 153.9,
+      "rotate": 270,
+      "attrs": { "common": "cathode" }
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb3",
+      "top": -153.8,
+      "left": 81.7,
+      "rotate": 180,
+      "attrs": { "common": "cathode" }
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb4",
+      "top": -91.2,
+      "left": 5.7,
+      "rotate": 90,
+      "attrs": { "common": "cathode" }
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb5",
+      "top": -34.4,
+      "left": 20.3,
+      "attrs": { "common": "cathode" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "rgb1:COM", "esp:GND.2", "green", [ "v0" ] ],
+    [ "rgb1:R", "esp:19", "green", [ "v0" ] ],
+    [ "rgb1:G", "esp:18", "green", [ "v0" ] ],
+    [ "rgb2:COM", "esp:GND.2", "green", [ "h8.4", "v90.9" ] ],
+    [ "rgb2:R", "esp:17", "green", [ "h8.8", "v177.4" ] ],
+    [ "rgb2:G", "esp:16", "green", [ "h37.6", "v204.9" ] ],
+    [ "rgb4:R", "esp:32", "green", [ "v0", "h-153.6", "v182.4" ] ],
+    [ "rgb4:G", "esp:33", "green", [ "v1.3", "h-144", "v163.2" ] ],
+    [ "rgb4:COM", "esp:GND.2", "green", [ "v0.1", "h-18.8" ] ],
+    [ "rgb3:G", "esp:25", "green", [ "v-9.6", "h-231.7", "v240" ] ],
+    [ "rgb3:COM", "esp:GND.2", "green", [ "v-9.2", "h-19.3" ] ],
+    [ "rgb3:R", "esp:26", "green", [ "v-28.8", "h-259.2", "v288" ] ],
+    [ "rgb5:COM", "esp:GND.2", "green", [ "v0" ] ],
+    [ "rgb5:B", "esp:23", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
